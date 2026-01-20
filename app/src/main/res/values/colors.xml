@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="holo_red_dark">#D32F2F</color>
+    <color name="holo_orange_dark">#F57C00</color>
+    <color name="holo_green_dark">#388E3C</color>
+    <color name="holo_blue_dark">#1976D2</color>
+</resources>
